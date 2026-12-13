@@ -1,3 +1,5 @@
+> **Status (December 2026):** This is the original BiasClear repository, kept as the v1 record. The live project, BiasClear v2, is at [biasclear/biasclear](https://github.com/biasclear/biasclear) and [biasclear.com](https://biasclear.com).
+
 # BiasClear
 
 ![CI](https://github.com/bws82/biasclear/actions/workflows/ci.yml/badge.svg)
